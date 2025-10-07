@@ -1,0 +1,19 @@
+<svg width="40" height="24" viewBox="0 0 40 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_14_397)">
+<path d="M0 0L40 24" stroke="url(#paint0_linear_14_397)"/>
+<path d="M40 0L1.08965e-06 24" stroke="url(#paint1_linear_14_397)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_14_397" x1="20" y1="0" x2="20" y2="24" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#BABABA"/>
+</linearGradient>
+<linearGradient id="paint1_linear_14_397" x1="20" y1="0" x2="20" y2="24" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#BABABA"/>
+</linearGradient>
+<clipPath id="clip0_14_397">
+<rect width="40" height="24" fill="white"/>
+</clipPath>
+</defs>
+</svg>

@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Godber';
+  src: url('./assets/fonts/Godber-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  background-color: #0E0E0E;
+  font-family: 'Godber', "Saira", "Space Grotesk", sans-serif;
+}
+
+
+.gradient-text {
+  background: linear-gradient(to bottom, #FFFFFF, #BABABA);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gradient2-text {
+  background: linear-gradient(to bottom, #C2C2C2, #A8A8A8);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gradient-icon {
+  background: linear-gradient(
+    180deg,
+    #C69A2C -6.12%,
+    #F4DD94 34.88%,
+    #FCF1BA 69.67%,
+    #C69538 117.99%
+  );
+}
+
+.golden-text {
+  background: linear-gradient(
+    180deg,
+    #C69A2C -6.12%,
+    #F4DD94 34.88%,
+    #FCF1BA 69.67%,
+    #C69538 117.99%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text; /* for Firefox */
+  color: transparent;
+}
+
+
+
+
+
+
+
